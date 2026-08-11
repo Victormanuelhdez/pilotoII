@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Plataforma interactiva para estudiar Norma de Testing BBVA, cumplimiento normativo, resiliencia, CVT y control interno con simuladores de 48 preguntas." name="description"/>
+<title>Testing &amp; Normativa Study Lab</title>
+<link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="noise"></div>
+<div class="bg-orb orb-a"></div>
+<div class="bg-orb orb-b"></div>
+<div class="bg-orb orb-c"></div>
+<header class="site-header">
+<button aria-label="Ir al inicio" class="brand" data-route="home" type="button">
+<span class="brand-mark">T</span>
+<span class="brand-copy">
+<strong>Testing &amp; Normativa</strong>
+<small>Study Lab</small>
+</span>
+</button>
+<nav class="site-nav">
+<button class="nav-link is-active" data-route="home">Inicio</button>
+<button class="nav-link" data-route="study">Estudio</button>
+<button class="nav-link" data-route="materials">Guía rápida</button>
+<button class="nav-link" data-route="flashcards">Tarjetas</button>
+<button class="nav-link" data-route="configure">Exámenes</button>
+<button class="nav-link" data-route="progress">Progreso</button>
+</nav>
+<div class="header-tools">
+<button class="ghost-btn small-btn" id="themeToggle" type="button">Tema</button>
+<button class="ghost-btn mobile-menu" id="menuToggle" type="button">Menú</button>
+</div>
+</header>
+<aside class="mobile-panel" id="mobilePanel">
+<button data-route="home">Inicio</button>
+<button data-route="study">Estudio</button>
+<button data-route="materials">Guía rápida</button>
+<button data-route="flashcards">Tarjetas</button>
+<button data-route="configure">Exámenes</button>
+<button data-route="mistakes">Errores</button>
+<button data-route="progress">Progreso</button>
+</aside>
+<main class="main-shell">
+<section class="screen is-visible" id="screen-home">
+<section class="home-hero">
+<div class="home-copy">
+<span class="home-badge">CERTIFICACIÓN · TESTING &amp; NORMATIVA · EXAMEN REAL: 48 PREGUNTAS</span>
+<div class="headline-wrap">
+<svg aria-hidden="true" class="color-ribbon" preserveaspectratio="none" viewbox="0 0 920 360">
+<defs>
+<lineargradient id="asoRibbon" x1="0" x2="1" y1="0" y2="1">
+<stop offset="0%" stop-color="#ff2d55"></stop>
+<stop offset="18%" stop-color="#ff8a00"></stop>
+<stop offset="36%" stop-color="#ffd600"></stop>
+<stop offset="54%" stop-color="#33d17a"></stop>
+<stop offset="72%" stop-color="#3478f6"></stop>
+<stop offset="100%" stop-color="#8e44ff"></stop>
+</lineargradient>
+</defs>
+<path d="M8 244 C 92 137, 154 311, 238 186 S 381 274 478 139 S 631 258 732 126 S 846 188 912 56" fill="none" stroke="url(#asoRibbon)" stroke-linecap="round" stroke-linejoin="round" stroke-width="64"></path>
+<path d="M8 244 C 92 137, 154 311, 238 186 S 381 274 478 139 S 631 258 732 126 S 846 188 912 56" fill="none" stroke="rgba(255,255,255,.38)" stroke-linecap="round" stroke-width="9"></path>
+</svg>
+<h1><span>Domina Testing.</span><span>Entiende la</span><span class="accent-word">normativa.</span></h1>
+</div>
+<p class="home-intro">Estudia con una ruta construida a partir de los dos PDFs: marco regulatorio, resiliencia, seguridad, SDLC, Norma de Testing, tipos de pruebas, E2E, CVT y control interno. Practica con un banco amplio y simuladores completos de 48 reactivos.</p>
+<div class="home-actions">
+<button class="home-btn home-btn-primary" data-route="study">Explorar temario</button>
+<button class="home-btn home-btn-secondary" data-route="configure">Iniciar quiz</button>
+</div>
+<div aria-label="Temas disponibles" class="home-topic-row"><button data-topic-shortcut="marco-regulatorio">MARCO</button><button data-topic-shortcut="gobierno-resiliencia">RESILIENCIA</button><button data-topic-shortcut="seguridad-informacion">SEGURIDAD</button><button data-topic-shortcut="sdlc-seguro">SDLC</button><button data-topic-shortcut="testing-fundamentos">TESTING</button><button data-topic-shortcut="e2e-cvt">CVT</button></div>
+</div>
+<aside aria-label="Examen real indicado: 48 preguntas" class="hero-type-art">
+<span class="type-score">48</span>
+<span class="type-aso">TESTING</span>
+<span class="type-percent">NORMA</span>
+<span class="type-equivalent">+</span>
+<span class="type-rest">CVT</span>
+<span class="type-java">RCS</span>
+<span class="type-formula">✓ banco amplio · 4 simuladores</span>
+</aside>
+</section>
+<section aria-label="Resumen de progreso" class="home-metrics">
+<article><small>Intentos</small><strong id="statAttempts">0</strong></article>
+<article><small>Promedio</small><strong id="statAverage">0%</strong></article>
+<article><small>Mejor resultado</small><strong id="statBest">0%</strong></article>
+<article><small>Errores por reforzar</small><strong id="statMistakes">0</strong></article>
+<article class="metric-message"><small>Formato real indicado</small><strong>48 preguntas</strong><span>simuladores completos</span></article>
+</section>
+<section class="home-path">
+<div class="path-intro">
+<span class="home-badge">RUTA DE ESTUDIO</span>
+<h2>Estudiar menos tiempo, pero con mejor orden.</h2>
+<p>La página te lleva de comprensión a simulación. Cada bloque abre directamente la herramienta correspondiente.</p>
+</div>
+<div class="path-list">
+<button class="path-item" data-route="study">
+<span class="path-number">01</span>
+<span class="path-copy"><strong>Comprender</strong><small>Temario visual, reglas mentales y trampas frecuentes.</small></span>
+<span class="path-arrow">↗</span>
+</button>
+<button class="path-item" data-route="flashcards">
+<span class="path-number">02</span>
+<span class="path-copy"><strong>Recordar</strong><small>Tarjetas amplias con respuesta, regla mental y seguimiento.</small></span>
+<span class="path-arrow">↗</span>
+</button>
+<button class="path-item" data-quick="10">
+<span class="path-number">03</span>
+<span class="path-copy"><strong>Detectar huecos</strong><small>Reto rápido de 10 preguntas con explicación inmediata.</small></span>
+<span class="path-arrow">↗</span>
+</button>
+<button class="path-item" data-quick="48">
+<span class="path-number">04</span>
+<span class="path-copy"><strong>Simular</strong><small>Simulacro completo de 48 preguntas sin inventar una meta oficial.</small></span>
+<span class="path-arrow">↗</span>
+</button>
+</div>
+</section>
+<section class="home-countdown">
+<div>
+<span class="home-badge">FECHA DEL EXAMEN</span>
+<h2>Define tu fecha y mide cuánto tiempo te queda para repasar.</h2>
+</div>
+<div class="countdown-box" id="countdownBox"></div>
+<label class="date-field">
+<span>Cambiar fecha</span>
+<input id="examDateInput" type="date"/>
+</label>
+</section>
+</section>
+<section class="screen" id="screen-study">
+<section class="inner-hero inner-hero-study">
+<div class="inner-hero-copy">
+<span class="home-badge">ESTUDIO · 10 BLOQUES · DOS FUENTES</span>
+<div class="inner-title-wrap">
+<span aria-hidden="true" class="inner-ribbon"></span>
+<h1>Entiende primero.<br/><strong>Memoriza después.</strong></h1>
+</div>
+<p>Cambia de bloque desde la columna izquierda. Cada concepto incluye explicación, regla mental, trampa típica y datos rápidos para repasar sin leer los PDFs de principio a fin.</p>
+<label class="editorial-control">
+<span>Buscar concepto</span>
+<input id="studySearch" placeholder="Ej. CIDA, CUB, DORA, C204, RMP, SAST, CVT..." type="search"/>
+</label>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">TEMARIO</span>
+<span class="inner-ghost-number">10</span>
+<span class="inner-ghost-side">CONCEPTOS</span>
+<span class="inner-ghost-small">NORMA · TESTING · CVT</span>
+</div>
+</section>
+<div class="study-layout editorial-study">
+<aside class="study-sidebar reveal" id="topicSidebar"></aside>
+<div class="study-stage reveal" id="studyStage"></div>
+</div>
+</section>
+<section class="screen" id="screen-materials">
+<section class="inner-hero inner-hero-materials">
+<div class="inner-hero-copy">
+<span class="home-badge">GUÍA RÁPIDA · PUNTOS DE ALTO VALOR</span>
+<div class="inner-title-wrap"><span aria-hidden="true" class="inner-ribbon"></span><h1>Repasa reglas.<br/><strong>No párrafos enteros.</strong></h1></div>
+<p>Resumen de números, responsables, siglas y diferencias que pueden convertirse fácilmente en reactivos de examen.</p>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">48</span><span class="inner-ghost-number">10</span><span class="inner-ghost-side">CLAVES</span><span class="inner-ghost-small">CIDA · CVT · RMP · C204</span>
+</div>
+</section>
+<div class="materials-layout materials-layout-html">
+<aside aria-label="Índice de guía rápida" class="materials-index">
+<div class="materials-index-head"><span class="home-badge">ÍNDICE</span><h2>Guías de repaso</h2><p>Abre un bloque y úsalo como acordeón de última vuelta.</p></div>
+<button class="material-item is-active" data-material-target="material-testing" type="button"><span class="material-number">01</span><span><strong>Testing</strong><small>7 principios, 10 tipos y umbrales</small></span><span class="material-arrow">→</span></button>
+<button class="material-item" data-material-target="material-evidence" type="button"><span class="material-number">02</span><span><strong>Evidencias</strong><small>C204, retención, errores y datos reales</small></span><span class="material-arrow">→</span></button>
+<button class="material-item" data-material-target="material-control" type="button"><span class="material-number">03</span><span><strong>Control interno</strong><small>Tres líneas, RCA, TOD y TOE</small></span><span class="material-arrow">→</span></button>
+<button class="material-item" data-material-target="material-cvt" type="button"><span class="material-number">04</span><span><strong>CVT</strong><small>16 controles y responsable</small></span><span class="material-arrow">→</span></button>
+<button class="material-item" data-material-target="material-acronyms" type="button"><span class="material-number">05</span><span><strong>Siglas</strong><small>CUB, CIDA, CRQ, RMP, SAST, SCA...</small></span><span class="material-arrow">→</span></button>
+</aside>
+<section class="material-html-stage">
+<article class="material-panel is-active" data-material-panel="" id="material-testing">
+<span class="section-kicker">TESTING</span><h2>Lo que no conviene confundir</h2>
+<section class="material-block"><h3>7 principios</h3><div class="material-comparison-grid">
+<div class="material-note"><h4>1–2 · Conflictos regulatorios</h4><ul><li><strong>Prevalencia:</strong> mayor rango.</li><li><strong>Concurrencia:</strong> más restrictiva.</li></ul></div>
+<div class="material-note"><h4>3–4 · Viabilidad</h4><ul><li>Técnica o económica.</li><li>Si no se ejecuta: excepción documentada y controles compensatorios cuando sea posible.</li></ul></div>
+<div class="material-note"><h4>5–7 · Estrategia</h4><ul><li>Proporcionalidad por riesgo.</li><li>Máxima automatización.</li><li>Shift Left.</li></ul></div>
+</div></section>
+<section class="material-block"><h3>10 tipos de pruebas</h3><p>Análisis estático · Unitarias · Integración · Regresión · Aceptación · Seguridad · UI · Rendimiento/Capacidad · Accesibilidad · Verificación postproducción.</p></section>
+<section class="material-block"><h3>Umbrales destacados</h3><p><strong>Unitarias:</strong> 100% Pass y cobertura ≥ 80%. <strong>Análisis estático:</strong> Quality Gate one-standard y 0 Critical / 0 Major / 0 Security Issues en la tabla del curso. <strong>Aceptación:</strong> 100% Pass y aprobación explícita del PO.</p></section>
+</article>
+<article class="material-panel" data-material-panel="" hidden="" id="material-evidence">
+<span class="section-kicker">EVIDENCIAS</span><h2>Trazabilidad y reglas numéricas</h2>
+<section class="material-block"><h3>C204</h3><p>Matriz estándar de casos de prueba en México. Vincula información de proyecto, casos, defectos y evidencias.</p></section>
+<section class="material-block"><h3>Retención</h3><div class="material-comparison-grid">
+<div class="material-note"><h4>General</h4><p>Mínimo <strong>3 meses</strong> o las últimas <strong>10 ejecuciones</strong>, lo que ocurra primero.</p></div>
+<div class="material-note"><h4>DORA / SOX</h4><p>Mínimo <strong>12 meses</strong>.</p></div>
+<div class="material-note"><h4>Administración</h4><p>Service Owner y App Owners gestionan permisos y almacenamiento; acceso general restringido.</p></div>
+</div></section>
+<section class="material-block"><h3>Datos reales en previos</h3><p>Evítalos. Si son indispensables: enmascaramiento/anonimización con HAD, seguridad equivalente si no pueden enmascararse y destrucción al terminar.</p></section>
+<section class="material-block"><h3>Error de prueba</h3><p><strong>Corregido</strong> · <strong>Falso positivo</strong> · <strong>Asumido</strong>. El asumido debe documentarse y la responsabilidad recae en el Service Owner.</p></section>
+</article>
+<article class="material-panel" data-material-panel="" hidden="" id="material-control">
+<span class="section-kicker">CONTROL INTERNO</span><h2>Quién hace qué</h2>
+<section class="material-block"><div class="material-comparison-grid">
+<div class="material-note"><h4>1ª Línea</h4><p>Desarrollo, Tech Leads y Product Owners. Ejecutan controles y son dueños del riesgo cotidiano. Herramienta de autocontrol: CVT.</p></div>
+<div class="material-note"><h4>2ª Línea</h4><p>RCS IT. Define marco, asesora, verifica independientemente y realiza challenge.</p></div>
+<div class="material-note"><h4>3ª Línea</h4><p>Auditoría Interna. Revisión independiente y objetiva sobre el sistema de control.</p></div>
+</div></section>
+<section class="material-block"><h3>RCA → TOD → TOE</h3><p><strong>RCA:</strong> identifica controles clave. <strong>TOD:</strong> valida si el control está bien diseñado. <strong>TOE:</strong> prueba con evidencia si se ejecuta consistentemente.</p></section>
+<section class="material-block"><h3>Gap</h3><p>Evidencia inexistente, incorrecta o incompleta puede generar una Deficiencia/Gap. Debe tener responsable, fechas compromiso, corrección de causa raíz y seguimiento hasta cierre.</p></section>
+</article>
+<article class="material-panel" data-material-panel="" hidden="" id="material-cvt">
+<span class="section-kicker">CVT</span><h2>16 controles del checklist</h2>
+<section class="material-block"><p><strong>Responsable final:</strong> Change Lead. <strong>Regla:</strong> un CVT por objetivo de negocio/proyecto que agrupa los CRQs técnicos asociados.</p></section>
+<section class="material-block"><ol class="material-list">
+<li>DyD-001 · Definición Funcional y técnica</li><li>DyD-002 · Código fuente en repositorio corporativo</li><li>DyD-003 · Análisis estático de código fuente</li><li>DyD-004 · Pruebas de seguridad aplicativa</li>
+<li>DyD-005 · Verificación de hacking ético</li><li>DyD-006 · Pruebas funcionales y técnicas previas</li><li>DyD-007 · Pruebas de rendimiento</li><li>DyD-008 · Pruebas funcionales y técnicas posteriores</li>
+<li>PRO-01 · Gestión del cambio cada fase</li><li>PRO-02 · Ready for operation</li><li>SEG-01 · Perfilado de usuario delegado IAM</li><li>SEG-02 · Transacciones/perfiles IAM</li>
+<li>FRA-01 · Monitorización del fraude</li><li>DMA-01 · Boletín Demand Management I&amp;O</li><li>PRO-03 · Gestión de respaldos</li><li>DyD-09 · Consentimiento de uso de datos reales en previos</li>
+</ol></section>
+</article>
+<article class="material-panel" data-material-panel="" hidden="" id="material-acronyms">
+<span class="section-kicker">SIGLAS</span><h2>Mapa de memoria</h2>
+<section class="material-block"><div class="material-comparison-grid">
+<div class="material-note"><h4>CUB</h4><p>Circular Única de Bancos.</p></div><div class="material-note"><h4>CIDA</h4><p>Confidencialidad, Integridad, Disponibilidad, Autenticidad.</p></div>
+<div class="material-note"><h4>CVT</h4><p>Checklist de Validación Técnica.</p></div><div class="material-note"><h4>CRQ</h4><p>Change Request asociado a la liberación.</p></div>
+<div class="material-note"><h4>C204</h4><p>Matriz de casos de prueba.</p></div><div class="material-note"><h4>T950</h4><p>Formato de evidencia citado en controles CVT.</p></div>
+<div class="material-note"><h4>RMP</h4><p>Riesgo Mitigado por Pruebas.</p></div><div class="material-note"><h4>FDS</h4><p>Frontline Development Support para incidencias en EEPP.</p></div>
+<div class="material-note"><h4>SAST</h4><p>Análisis Estático de Seguridad.</p></div><div class="material-note"><h4>SCA</h4><p>Análisis de Composición de Software.</p></div>
+<div class="material-note"><h4>TOD</h4><p>Test of Design.</p></div><div class="material-note"><h4>TOE</h4><p>Test of Effectiveness.</p></div>
+</div></section>
+</article>
+</section>
+</div>
+</section>
+<section class="screen" id="screen-flashcards">
+<section class="inner-hero inner-hero-cards">
+<div class="inner-hero-copy">
+<span class="home-badge">RECUERDO ACTIVO · FLIP CARDS</span>
+<div class="inner-title-wrap">
+<span aria-hidden="true" class="inner-ribbon"></span>
+<h1>No leas dos veces.<br/><strong>Intenta recordarlo.</strong></h1>
+</div>
+<p>Haz clic para voltear la tarjeta. Después marca si la dominaste o si debe volver a tu lista de repaso.</p>
+<label class="editorial-control compact-control">
+<span>Filtrar por tema</span>
+<select id="flashTopicSelect"></select>
+</label>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">CARDS</span>
+<span class="inner-ghost-number">01/88</span>
+<span class="inner-ghost-side">MEMORIA</span>
+<span class="inner-ghost-small">CONCEPTO · REGLA · TRAMPA</span>
+</div>
+</section>
+<div class="flash-stage reveal editorial-flash">
+<div class="flash-card-shell" id="flashCard">
+<div class="flash-card-inner">
+<article class="flash-face front-face">
+<span class="flash-badge" id="flashTopicLabel"></span>
+<h2 id="flashQuestion"></h2>
+<p class="flash-hint">Haz clic para ver la respuesta</p>
+</article>
+<article class="flash-face back-face">
+<span class="flash-badge alt">Respuesta</span>
+<p id="flashAnswer"></p>
+<small id="flashMemory"></small>
+</article>
+</div>
+</div>
+<div class="flash-toolbar">
+<button class="ghost-btn" id="flashPrev">Anterior</button>
+<div class="flash-meta">
+<strong id="flashCounter">1 / 1</strong>
+<small id="flashStatus">Estado: sin evaluar</small>
+</div>
+<button class="ghost-btn" id="flashNext">Siguiente</button>
+</div>
+<div class="flash-actions">
+<button class="secondary-btn danger-soft" id="flashReview">Necesito repaso</button>
+<button class="primary-btn success-soft" id="flashKnown">La recordé</button>
+</div>
+</div>
+</section>
+<section class="screen" id="screen-configure">
+<section class="inner-hero inner-hero-quiz">
+<div class="inner-hero-copy">
+<span class="home-badge">QUIZ · 5 / 10 / 20 / 48 PREGUNTAS</span>
+<div class="inner-title-wrap">
+<span aria-hidden="true" class="inner-ribbon"></span>
+<h1>Configura el reto.<br/><strong>Mide lo que sabes.</strong></h1>
+</div>
+<p>Usa práctica para recibir explicación inmediata o simulación para revisar todo al final. Los emuladores completos contienen 48 preguntas.</p>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">QUIZ</span>
+<span class="inner-ghost-number">48Q</span>
+<span class="inner-ghost-side">SIMULADOR</span>
+<span class="inner-ghost-small">PRÁCTICA · EXAMEN · REPASO</span>
+</div>
+</section>
+<form class="config-layout reveal editorial-config" id="quizConfig">
+<article class="config-card" data-step="01">
+<h3>Modalidad</h3>
+<label class="choice-block">
+<input checked="" name="mode" type="radio" value="practice"/>
+<span><strong>Práctica</strong><small>Retroalimentación inmediata después de cada pregunta.</small></span>
+</label>
+<label class="choice-block">
+<input name="mode" type="radio" value="simulation"/>
+<span><strong>Simulación</strong><small>Resultados y explicaciones hasta el final.</small></span>
+</label>
+</article>
+<article class="config-card" data-step="02">
+<h3>Número de preguntas</h3>
+<div class="chip-row"><label class="pill-choice"><input name="count" type="radio" value="5"/><span>5</span></label><label class="pill-choice"><input checked="" name="count" type="radio" value="10"/><span>10</span></label><label class="pill-choice"><input name="count" type="radio" value="20"/><span>20</span></label><label class="pill-choice"><input name="count" type="radio" value="48"/><span>48</span></label></div>
+<p class="muted">El examen real indicado tiene 48 preguntas. Los PDFs compartidos no proporcionan un umbral oficial de aprobación, por eso la plataforma no inventa uno.</p>
+</article>
+<article class="config-card" data-step="03">
+<h3>Enfoque</h3>
+<label class="input-stack">
+<span>Filtro de preguntas</span>
+<select id="quizTopic" name="topic">
+<option value="all">Todos los temas</option>
+<option value="weak">Mis temas más débiles</option>
+<option value="mistakes">Solo errores guardados</option>
+</select>
+</label>
+<label class="switch-row">
+<input id="timerCheck" type="checkbox"/>
+<span><strong>Activar temporizador</strong><small>75 segundos por pregunta como herramienta de práctica; no se presenta como tiempo oficial.</small></span>
+</label>
+</article>
+<aside class="config-summary-box">
+<span class="section-kicker">Resumen</span>
+<h2 id="configTitle">Práctica de 10 preguntas</h2>
+<p id="configText">Todos los temas · explicación inmediata</p>
+<div class="goal-pill" id="configGoal">Práctica corta: 10 preguntas</div>
+<button class="primary-btn wide" type="submit">Comenzar</button>
+</aside>
+</form>
+<section class="exact-quiz-section">
+<div class="exact-quiz-heading">
+<span class="home-badge">EMULADORES DE 48 PREGUNTAS</span>
+<h2>Simulacros completos</h2>
+<p>Cuatro combinaciones construidas con el banco extraído y transformado de los dos PDFs.</p>
+</div>
+<div class="exact-quiz-grid">
+<article class="exact-quiz-card">
+<span class="exact-quiz-number">01</span><div><small>48 PREGUNTAS · EQUILIBRADO</small><h3>Simulacro General A</h3><p>Todos los bloques.</p></div>
+<button class="home-btn home-btn-primary" data-exact-quiz="simulacro-general-a" type="button">Iniciar</button>
+</article>
+<article class="exact-quiz-card">
+<span class="exact-quiz-number">02</span><div><small>48 PREGUNTAS · EQUILIBRADO</small><h3>Simulacro General B</h3><p>Segunda combinación.</p></div>
+<button class="home-btn home-btn-primary" data-exact-quiz="simulacro-general-b" type="button">Iniciar</button>
+</article>
+<article class="exact-quiz-card">
+<span class="exact-quiz-number">03</span><div><small>48 PREGUNTAS · FOCO TESTING</small><h3>Simulacro Testing</h3><p>Norma, directrices, pruebas y E2E.</p></div>
+<button class="home-btn home-btn-primary" data-exact-quiz="simulacro-testing" type="button">Iniciar</button>
+</article>
+<article class="exact-quiz-card">
+<span class="exact-quiz-number">04</span><div><small>48 PREGUNTAS · FOCO NORMATIVA</small><h3>Simulacro Normativa</h3><p>Regulación, resiliencia, seguridad, SDLC y control.</p></div>
+<button class="home-btn home-btn-primary" data-exact-quiz="simulacro-normativa" type="button">Iniciar</button>
+</article>
+</div>
+</section>
+</section>
+<section class="screen" id="screen-exam">
+<div class="exam-shell reveal">
+<header class="exam-head">
+<div>
+<span class="hero-pill soft" id="examModeBadge">Práctica</span>
+<strong id="examProgressText">Pregunta 1 de 48</strong>
+</div>
+<div class="exam-tools">
+<button class="ghost-btn danger-soft" id="leaveExam">Salir</button>
+</div>
+</header>
+<div class="progress-line"><span id="examProgressBar"></span></div>
+<article class="question-card">
+<div class="question-topline">
+<span class="tag-badge" id="questionTopic"></span>
+<span class="muted-strong" id="questionDifficulty"></span>
+<span class="muted-strong" id="questionType"></span>
+</div>
+<h1 id="questionText"></h1>
+<pre class="question-code hidden" id="questionCode"><code></code></pre>
+<form class="answer-grid" id="answerForm"></form>
+<div aria-live="polite" class="timer-box exam-timer-inline hidden" id="examTimer">01:15</div>
+<div class="feedback-box hidden" id="feedbackBox">
+<strong id="feedbackTitle"></strong>
+<p id="feedbackText"></p>
+<small id="feedbackSource"></small>
+</div>
+<div class="question-actions">
+<button class="ghost-btn" id="prevQuestion" type="button">Anterior</button>
+<button class="primary-btn" id="mainQuestionAction" type="button">Comprobar</button>
+</div>
+</article>
+<section class="question-navigator-section">
+<div class="question-navigator-heading">
+<span class="home-badge">ÍNDICE DEL CUESTIONARIO</span>
+<p>Selecciona un número para ir directamente a esa pregunta.</p>
+</div>
+<nav aria-label="Índice de preguntas" class="question-navigator" id="questionNavigator"></nav>
+</section>
+</div>
+</section>
+<section class="screen" id="screen-results">
+<div class="results-stage reveal">
+<section class="results-hero">
+<div class="score-disc">
+<strong id="resultScore">0%</strong>
+<span id="resultStatus">Pendiente</span>
+</div>
+<div class="result-copy">
+<span class="hero-pill soft">RESULTADO</span>
+<h1 id="resultTitle">Resumen del intento</h1>
+<p id="resultSummary"></p>
+<div class="hero-actions">
+<button class="primary-btn" id="retryQuiz">Reintentar</button>
+<button class="ghost-btn" data-route="mistakes">Ver errores</button>
+</div>
+</div>
+</section>
+<section class="results-grid">
+<article class="feature-panel">
+<div class="section-kicker">Desglose</div>
+<h3>Rendimiento por tema</h3>
+<div id="topicBreakdown"></div>
+</article>
+<article class="feature-panel">
+<div class="section-kicker">Siguiente paso</div>
+<h3 id="resultAdviceTitle">Sigue reforzando</h3>
+<p id="resultAdviceText"></p>
+</article>
+</section>
+<section class="review-panel">
+<div class="section-kicker">Revisión pregunta por pregunta</div>
+<div id="answerReview"></div>
+</section>
+</div>
+</section>
+<section class="screen" id="screen-mistakes">
+<section class="inner-hero inner-hero-errors">
+<div class="inner-hero-copy">
+<span class="home-badge">ERRORES · REPASO DIRIGIDO</span>
+<div class="inner-title-wrap">
+<span aria-hidden="true" class="inner-ribbon"></span>
+<h1>Fallar sirve.<br/><strong>Si vuelves al error.</strong></h1>
+</div>
+<p>Las preguntas que fallas quedan guardadas en este navegador para volver a practicarlas de forma dirigida.</p>
+<button class="home-btn home-btn-primary" id="practiceMistakes">Practicar errores</button>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">ERROR</span>
+<span class="inner-ghost-number">↻</span>
+<span class="inner-ghost-side">REPASO</span>
+<span class="inner-ghost-small">FALLA · ENTIENDE · REPITE</span>
+</div>
+</section>
+<div class="mistakes-layout reveal editorial-mistakes" id="mistakesList"></div>
+</section>
+<section class="screen" id="screen-progress">
+<section class="inner-hero inner-hero-progress">
+<div class="inner-hero-copy">
+<span class="home-badge">PROGRESO · LOCALSTORAGE</span>
+<div class="inner-title-wrap">
+<span aria-hidden="true" class="inner-ribbon"></span>
+<h1>Mide el avance.<br/><strong>No la sensación.</strong></h1>
+</div>
+<p>Consulta promedio, mejor resultado, tarjetas dominadas y rendimiento por tema. Todo queda guardado únicamente en este navegador.</p>
+<button class="home-btn home-btn-secondary danger-soft" id="clearProgress">Borrar progreso</button>
+</div>
+<div aria-hidden="true" class="inner-type-art">
+<span class="inner-ghost-main">DATA</span>
+<span class="inner-ghost-number">48Q</span>
+<span class="inner-ghost-side">PROGRESO</span>
+<span class="inner-ghost-small">INTENTOS · TEMAS · ERRORES</span>
+</div>
+</section>
+<section class="stats-wall reveal editorial-stats">
+<article><small>Intentos</small><strong id="progressAttempts">0</strong></article>
+<article><small>Promedio</small><strong id="progressAverage">0%</strong></article>
+<article><small>Mejor</small><strong id="progressBest">0%</strong></article>
+<article><small>Tarjetas dominadas</small><strong id="progressCards">0</strong></article>
+</section>
+<section class="results-grid reveal">
+<article class="feature-panel">
+<div class="section-kicker">Temas</div>
+<h3>Dominio por tema</h3>
+<div id="progressTopics"></div>
+</article>
+<article class="feature-panel">
+<div class="section-kicker">Historial</div>
+<h3>Últimos intentos</h3>
+<div id="historyList"></div>
+</article>
+</section>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+<script src="data/topics.js"></script>
+<script src="data/questions.js"></script>
+<script src="data/exam-sets.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
